@@ -22,8 +22,8 @@ topics = ['v3/somewhere@ttn/devices/somedevice/up']
 topic = 'freemdu_home/.../operating_mode/value'
 
 [temperature]
-'v3/sombody@ttn/devices/fridge-temperature/up' = 5
-'v3/sombody@ttn/devices/freezer-temperature/up' = -18
+'v3/somebody@ttn/devices/fridge-temperature/up' = 5
+'v3/somebody@ttn/devices/freezer-temperature/up' = -18
 
 [pushover]
 user = '...'
